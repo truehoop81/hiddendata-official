@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T899BVJP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="useCasesPageTitle">Utiliser HiddenData : cas d'usage et questions fréquentes</title>
+  <meta name="description" content="Cas d'usage de HiddenData : consulter des fichiers privés sur un PC partagé, sauvegarder dans votre Google Drive et restaurer sur un nouveau téléphone, ouvrir le même coffre sur votre téléphone et dans Chrome sur votre PC, et questions fréquentes.">
+  <link rel="canonical" href="https://hiddendata.app/fr/use-cases.html">
+  <link rel="alternate" hreflang="x-default" href="https://hiddendata.app/use-cases.html">
+  <link rel="alternate" hreflang="en" href="https://hiddendata.app/en/use-cases.html">
+  <link rel="alternate" hreflang="ko" href="https://hiddendata.app/ko/use-cases.html">
+  <link rel="alternate" hreflang="ja" href="https://hiddendata.app/ja/use-cases.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://hiddendata.app/zh-TW/use-cases.html">
+  <link rel="alternate" hreflang="es" href="https://hiddendata.app/es/use-cases.html">
+  <link rel="alternate" hreflang="de" href="https://hiddendata.app/de/use-cases.html">
+  <link rel="alternate" hreflang="fr" href="https://hiddendata.app/fr/use-cases.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://hiddendata.app/pt-BR/use-cases.html">
+  <link rel="icon" type="image/png" href="../icon-128.png">
+  <link rel="apple-touch-icon" href="../icon-128.png">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HiddenData">
+  <meta property="og:title" content="Utiliser HiddenData : cas d'usage et questions fréquentes">
+  <meta property="og:description" content="Cas d'usage de HiddenData : consulter des fichiers privés sur un PC partagé, sauvegarder dans votre Google Drive et restaurer sur un nouveau téléphone, ouvrir le même coffre sur votre téléphone et dans Chrome sur votre PC, et questions fréquentes.">
+  <meta property="og:url" content="https://hiddendata.app/fr/use-cases.html">
+  <meta property="og:image" content="https://hiddendata.app/og-image-1200x630.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="HiddenData Real-World Use Cases &amp; Technical FAQ">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Utiliser HiddenData : cas d'usage et questions fréquentes">
+  <meta name="twitter:description" content="Cas d'usage de HiddenData : consulter des fichiers privés sur un PC partagé, sauvegarder dans votre Google Drive et restaurer sur un nouveau téléphone, ouvrir le même coffre sur votre téléphone et dans Chrome sur votre PC, et questions fréquentes.">
+  <meta name="twitter:image" content="https://hiddendata.app/og-image-1200x630.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../pages.css">
+
+  <!-- JSON-LD Structured Data: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is left on my device when I view a file?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "While you view photos, GIFs and videos, the file is unlocked in memory only for as long as you view it. If you save a file yourself (for example with decrypt-and-save in Chrome), that copy stays on your device. On Android, opening a file in another app creates a temporary copy, which is deleted when you are done. Operating-system behavior such as swap files is outside HiddenData's control."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "If I forget my master password, is there really no way to recover it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, there is no way to recover it. Your password never leaves your device and we keep no recovery key, so even HiddenData cannot open your files. That also means there is no secret way in. Please write your master password down and keep it somewhere safe."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I view large videos and animated GIFs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. A large video is not unlocked all at once. Only the part you are watching is unlocked, and when you skip ahead it jumps straight to that spot. Videos in your Google Drive are fetched only as needed. How smooth playback is depends on your device, your connection, and the video formats your browser or phone supports."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use it without an internet connection?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. A vault kept on your device lets you encrypt files, view them and change your password with no internet. You need a connection for Google Drive backup, signing in and the Pro check. Pro keeps working for up to 30 days offline after the last successful check."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I open the same vault on my phone and in Chrome on my PC?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Keep your vault on your own Google Drive (Pro) or a USB-C external SSD, and sign in with the same Google account in the phone app and in Chrome on your PC. The same files then open on the other side, with no converting or re-encrypting. You unlock them with your master password."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if my internet drops while uploading to Google Drive?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In the HiddenData extension in Chrome on your PC, a large file you are uploading to your Google Drive does not start over if the connection drops. It picks up where it stopped."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can HiddenData see the other files in my Google Drive?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. HiddenData asks Google only for the access it needs to handle the files it created and its own settings. It cannot open, change or delete the documents and photos already in your Drive, and it cannot even check whether they exist."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I really pay for Pro only once?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Pro is a one-time payment for life (US$8.99), with no subscription. Pro gives you multiple vaults, folders, and Google Drive vault and backup. Sign in with the same Google account and it works in both the phone app and Chrome on your PC. One vault is free, with no limit on the number of files."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What kinds of files can I store?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Any file can be stored encrypted. In the app you can view photos, GIFs and videos directly, and the Chrome extension also shows PDFs and text files. Playback can vary by device and browser. Files such as ZIPs and Office documents open in another app. On Android, opening a file in another app creates a temporary copy, which is deleted when you are done."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does stealth mode hide?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In a crowded place such as a train or café, one tap hides your thumbnails while you browse your vault. Opening a file still shows its contents. File names are not hidden, so keep that in mind."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if I delete the app or reset my phone without signing in to Google?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If you sign in with Google, your vault's key is backed up to your own Google Drive. Key backup is free. Even if you reinstall the app or switch devices, signing in with the same Google account gets your key back so you can open the same vault. If you did not sign in, the key exists only on that device or browser, so after deleting the app or extension or resetting your data, even the exact password cannot open your existing files. If you forget your master password, nobody can recover it. Backing up your files to Google Drive is a Pro feature, and you upload them yourself."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Ambient Glow Effects -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="../icon-128.png" alt="HiddenData Logo" class="brand-logo" width="38" height="38">
+        <span class="brand-text">HiddenData</span>
+      </a>
+
+      <!-- Desktop Navigation (>= 992px) -->
+      <nav class="desktop-nav" aria-label="Desktop Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html#features" class="nav-link" data-i18n="navFeatures">Fonctionnalités</a></li>
+          <li><a href="security-architecture.html" class="nav-link" data-i18n="navSecurity">Sécurité</a></li>
+          <li><a href="compare.html" class="nav-link" data-i18n="navCompare">Comparatif</a></li>
+          <li><a href="use-cases.html" class="nav-link active" data-i18n="navUseCases">Cas d'usage</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="nav-link nav-link-highlight" target="_blank" rel="noopener noreferrer" data-i18n="navGooglePlay">Google Play</a></li>
+          <li><a href="privacy.html" class="nav-link" data-i18n="navPrivacy">Confidentialité</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions (Language, Hamburger Toggle) -->
+      <div class="header-actions">
+        <!-- 8 Language Switcher Dropdown -->
+        <div class="lang-switcher-wrapper">
+          <svg class="lang-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <select id="langSwitcher" class="lang-select" aria-label="Select Language">
+            <option value="en">English</option>
+            <option value="ko">한국어</option>
+            <option value="ja">日本語</option>
+            <option value="zh_TW">繁體中文</option>
+            <option value="es">Español</option>
+            <option value="de">Deutsch</option>
+            <option value="fr" selected>Français</option>
+            <option value="pt_BR">Português (BR)</option>
+          </select>
+          <svg class="lang-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </div>
+
+        <!-- Mobile Hamburger Toggle Button (< 992px) -->
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer / Overlay (< 992px) -->
+    <div class="mobile-nav-backdrop" id="mobileNavBackdrop" aria-hidden="true"></div>
+    <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation" aria-hidden="true">
+      <div class="mobile-nav-content">
+        <div class="mobile-nav-header">
+          <div class="mobile-nav-brand">
+            <img src="../icon-128.png" alt="HiddenData Logo" width="28" height="28" class="brand-logo">
+            <span class="brand-text">HiddenData</span>
+          </div>
+          <button type="button" class="mobile-nav-close" id="mobileNavClose" aria-label="Close navigation">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="index.html#features" class="mobile-nav-link" data-i18n="navFeatures">Fonctionnalités</a></li>
+          <li><a href="security-architecture.html" class="mobile-nav-link" data-i18n="navSecurity">Sécurité</a></li>
+          <li><a href="compare.html" class="mobile-nav-link" data-i18n="navCompare">Comparatif</a></li>
+          <li><a href="use-cases.html" class="mobile-nav-link active" data-i18n="navUseCases">Cas d'usage</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="mobile-nav-link mobile-nav-link-highlight" target="_blank" rel="noopener noreferrer" data-i18n="navGooglePlay">Google Play</a></li>
+          <li><a href="release-notes.html" class="mobile-nav-link" data-i18n="navReleaseNotes">Notes de version</a></li>
+          <li><a href="index.html#pricing" class="mobile-nav-link" data-i18n="navPricing">Tarifs</a></li>
+          <li><a href="index.html#guide" class="mobile-nav-link" data-i18n="navGuide">Guide Android</a></li>
+          <li><a href="index.html#faq" class="mobile-nav-link" data-i18n="navFaq">FAQ</a></li>
+          <li><a href="privacy.html" class="mobile-nav-link" data-i18n="navPrivacy">Confidentialité</a></li>
+        </ul>
+        <div class="mobile-nav-actions">
+          <a href="https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj" class="btn btn-primary mobile-btn-install" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="21.17" y1="8" x2="12" y2="8"></line>
+              <line x1="3.95" y1="6.06" x2="8.54" y2="14"></line>
+              <line x1="10.88" y1="21.94" x2="15.46" y2="14"></line>
+            </svg>
+            <span data-i18n="btnChromeStore">Ajouter à Chrome</span>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="btn btn-secondary mobile-btn-early" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="btnGooglePlay">Télécharger sur Google Play</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Sticky Subpage Navigation -->
+  <div class="subpage-nav-bar">
+    <div class="container subpage-nav-inner">
+      <ul class="toc-pills">
+        <li><a href="#scenarios" class="toc-pill-link" data-i18n="tocUcScenarios">1. Cas d'usage</a></li>
+        <li><a href="#case1" class="toc-pill-link" data-i18n="tocUcCase1">2. Sur un PC professionnel ou partagé</a></li>
+        <li><a href="#case2" class="toc-pill-link" data-i18n="tocUcCase2">3. Sauvegarde et restauration avec Google Drive</a></li>
+        <li><a href="#case3" class="toc-pill-link" data-i18n="tocUcCase3">4. Téléphone et Chrome sur PC, le même coffre</a></li>
+        <li><a href="#case4" class="toc-pill-link" data-i18n="tocUcCase4">5. Conserver des documents importants</a></li>
+        <li><a href="#faq" class="toc-pill-link" data-i18n="tocUcFaq">6. Questions fréquentes</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div class="page-hero-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+        <span data-i18n="useCasesBadge">Quand l'utiliser</span>
+      </div>
+
+      <h1 class="page-hero-title">
+        <span data-i18n="useCasesHeroTitle1">Quand HiddenData vous aide</span><br>
+        <span class="gradient-text-purple" data-i18n="useCasesHeroTitle2">et réponses aux questions fréquentes</span>
+      </h1>
+
+      <p class="page-hero-subtitle" data-i18n="useCasesHeroSub">Découvrez, à travers des exemples, comment garder vos photos et documents importants chiffrés, les ouvrir sur votre téléphone et dans Chrome sur votre PC, et les sauvegarder dans votre propre Google Drive.</p>
+
+      <div class="page-meta-bar">
+        <span class="page-meta-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          <span data-i18n="useCasesMetaScenarios">4 cas d'usage</span>
+        </span>
+        <span class="page-meta-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          <span data-i18n="useCasesMetaQuestions">Questions fréquentes</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main class="container whitepaper-article">
+
+    <!-- Section 1: 4 Core Use Cases Grid -->
+    <section id="scenarios" class="wp-section">
+      <div class="wp-section-header">
+        <span class="wp-section-num">01.</span>
+        <h2 class="wp-section-title" data-i18n="ucSec1Title">Quand c'est pratique</h2>
+      </div>
+
+      <div class="scenario-grid">
+
+        <!-- Case 1: Shared / Work PC viewing -->
+        <div id="case1" class="scenario-card">
+          <div class="scenario-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <h3 class="scenario-title" data-i18n="ucCase1Title">1. L'esprit tranquille sur un PC professionnel ou partagé</h3>
+          <p class="scenario-desc" data-i18n="ucCase1Desc">Ouvrir des photos personnelles sur un PC accessible à d'autres personnes n'a rien de rassurant. HiddenData s'ouvre dans le panneau latéral de Chrome et ne déchiffre les fichiers en mémoire que le temps où vous les consultez. Les fichiers que vous enregistrez vous-même restent sur ce PC : enregistrez donc avec prudence.</p>
+
+          <div class="scenario-steps-box">
+            <div class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-text" data-i18n="ucCase1Step1">Ouvrez le panneau latéral : cliquez sur l'icône HiddenData dans Chrome pour l'ouvrir.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-text" data-i18n="ucCase1Step2">Saisissez votre mot de passe principal : tapez-le pour ouvrir votre coffre.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-text" data-i18n="ucCase1Step3"><strong>Regardez tout de suite :</strong> consultez photos, GIF et vidéos directement dans le panneau.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">4</span>
+              <div class="step-text" data-i18n="ucCase1Step4"><strong>Fermez, c'est terminé :</strong> une fois le panneau fermé, vos fichiers disparaissent de l'écran.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 2: Zero-Knowledge Google Drive Media Backup -->
+        <div id="case2" class="scenario-card">
+          <div class="scenario-icon-wrapper" style="background:rgba(0, 229, 255, 0.12); border-color:rgba(0, 229, 255, 0.35); color:var(--neon-cyan);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
+          </div>
+          <h3 class="scenario-title" data-i18n="ucCase2Title">2. Sauvegardez dans votre Google Drive, restaurez sur un nouveau téléphone</h3>
+          <p class="scenario-desc" data-i18n="ucCase2Desc">Quand on change de téléphone ou qu'on le perd, les fichiers cachés disparaissent souvent avec lui. HiddenData chiffre vos fichiers et les sauvegarde dans votre propre Google Drive, puis les restaure quand vous vous connectez avec le même compte Google sur un nouveau téléphone. Les fichiers dans Drive sont du texte chiffré : même les outils d'IA ne peuvent pas les lire. (La sauvegarde sur Google Drive est une fonction Pro.)</p>
+
+          <div class="scenario-steps-box">
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-cyan);">1</span>
+              <div class="step-text" data-i18n="ucCase2Step1">Choisissez vos fichiers : sélectionnez ce que vous voulez protéger dans la galerie du téléphone ou un dossier du PC.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-cyan);">2</span>
+              <div class="step-text" data-i18n="ucCase2Step2">Chiffrez sur votre appareil : vos fichiers sont d'abord chiffrés en AES-256 sur votre propre appareil.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-cyan);">3</span>
+              <div class="step-text" data-i18n="ucCase2Step3">Envoyez vers votre Drive : les fichiers chiffrés sont envoyés dans votre propre Google Drive.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-cyan);">4</span>
+              <div class="step-text" data-i18n="ucCase2Step4"><strong>Restaurez sur votre nouveau téléphone :</strong> connectez-vous avec le même compte Google sur le nouveau téléphone et téléchargez les fichiers envoyés pour les rouvrir.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 3: Mobile to PC Seamless Sync -->
+        <div id="case3" class="scenario-card">
+          <div class="scenario-icon-wrapper" style="background:rgba(255, 215, 0, 0.12); border-color:var(--border-gold); color:var(--accent-gold);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+          </div>
+          <h3 class="scenario-title" data-i18n="ucCase3Title">3. Retrouvez le coffre de votre téléphone sur le grand écran de votre PC, dans Chrome</h3>
+          <p class="scenario-desc" data-i18n="ucCase3Desc">L'écran du téléphone vous paraît trop petit ? L'application Android et l'extension Chrome sur PC ne forment qu'un seul service. Connectez-vous avec le même compte Google et ouvrez le même coffre sur les deux.</p>
+
+          <div class="scenario-steps-box">
+            <div class="step-item">
+              <span class="step-num" style="background:var(--accent-gold); color:#000;">1</span>
+              <div class="step-text" data-i18n="ucCase3Step1">Ajoutez depuis votre téléphone : placez photos ou fichiers dans votre coffre depuis l'application Android.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--accent-gold); color:#000;">2</span>
+              <div class="step-text" data-i18n="ucCase3Step2"><strong>Transférez via Drive ou un SSD externe :</strong> envoyez vers votre propre Google Drive, ou conservez le coffre sur un SSD externe USB-C.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--accent-gold); color:#000;">3</span>
+              <div class="step-text" data-i18n="ucCase3Step3">Ouvrez sur votre PC : ouvrez le panneau latéral de Chrome, connectez-vous avec le même compte Google et saisissez votre mot de passe principal.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--accent-gold); color:#000;">4</span>
+              <div class="step-text" data-i18n="ucCase3Step4"><strong>Le même coffre :</strong> les fichiers ajoutés depuis votre téléphone s'ouvrent directement dans Chrome, sur le grand écran du PC.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 4: Sensitive Creative & Personal Assets -->
+        <div id="case4" class="scenario-card">
+          <div class="scenario-icon-wrapper" style="background:rgba(0, 230, 118, 0.12); border-color:rgba(0, 230, 118, 0.35); color:var(--neon-green);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          </div>
+          <h3 class="scenario-title" data-i18n="ucCase4Title">4. Conservez longtemps vos documents et travaux importants</h3>
+          <p class="scenario-desc" data-i18n="ucCase4Desc">Copies de pièces d'identité, contrats, papiers fiscaux, originaux de portfolio : si vous devez les garder des années, conservez-les sans craindre un abonnement mensuel. Pro se paie en une seule fois.</p>
+
+          <div class="scenario-steps-box">
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-green); color:#000;">1</span>
+              <div class="step-text" data-i18n="ucCase4Step1">Connectez un SSD externe : branchez un SSD externe USB-C et choisissez-le comme emplacement de votre coffre.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-green); color:#000;">2</span>
+              <div class="step-text" data-i18n="ucCase4Step2"><strong>Chiffrez en lot :</strong> sélectionnez de nombreux fichiers à la fois et chiffrez-les d'un seul coup.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-green); color:#000;">3</span>
+              <div class="step-text" data-i18n="ucCase4Step3"><strong>Classez dans des dossiers :</strong> avec Pro, vous pouvez créer des dossiers dans votre coffre.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-green); color:#000;">4</span>
+              <div class="step-text" data-i18n="ucCase4Step4">Un seul paiement : un paiement unique couvre votre téléphone et Chrome sur votre PC, sans abonnement.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 2: Extended Technical FAQ (10 Detailed Items) -->
+    <section id="faq" class="wp-section">
+      <div class="wp-section-header">
+        <span class="wp-section-num">02.</span>
+        <h2 class="wp-section-title" data-i18n="ucSec2Title">Questions fréquentes</h2>
+      </div>
+
+      <p class="wp-p" data-i18n="ucSec2P1">Les questions les plus fréquentes sur la consultation des fichiers, les mots de passe, l'usage hors connexion et le stockage dans le cloud.</p>
+
+      <div class="faq-accordion-group">
+
+        <!-- Q1: In-memory viewing -->
+        <details class="faq-item" open>
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q1.</span> <span data-i18n="faqQ1Title">Que reste-t-il sur mon appareil quand je consulte un fichier ?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ1Body">Quand vous consultez des photos, des GIF et des vidéos, le fichier n'est déchiffré en mémoire que le temps où vous le consultez. Si vous enregistrez un fichier vous-même (par exemple avec l'enregistrement déchiffré dans Chrome), cette copie reste sur votre appareil. Sur Android, ouvrir un fichier dans une autre application crée une copie temporaire, supprimée une fois que vous avez terminé. Les comportements propres au système d'exploitation, comme les fichiers d'échange, échappent au contrôle de HiddenData.</div>
+        </details>
+
+        <!-- Q2: Master Password Recovery -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q2.</span> <span data-i18n="faqQ2Title">Si j'oublie mon mot de passe principal, n'y a-t-il vraiment aucun moyen de le récupérer ?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ2Body">Oui, il n'existe aucun moyen de le récupérer. Votre mot de passe ne quitte jamais votre appareil et nous ne conservons aucune clé de récupération : même HiddenData ne peut pas ouvrir vos fichiers. Cela signifie aussi qu'il n'existe aucune porte dérobée. Notez votre mot de passe principal et gardez-le en lieu sûr.</div>
+        </details>
+
+        <!-- Q3: 4K 60fps & GIF Performance -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q3.</span> <span data-i18n="faqQ3Title">Puis-je regarder de grosses vidéos et des GIF animés ?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ3Body">Oui. Une grosse vidéo n'est pas déchiffrée d'un seul coup : seule la partie que vous regardez l'est, et si vous avancez, la lecture saute directement à cet endroit. Les vidéos de votre Google Drive ne sont récupérées qu'au fur et à mesure des besoins. La fluidité de la lecture dépend de votre appareil, de votre connexion et des formats vidéo pris en charge par votre navigateur ou votre téléphone.</div>
+        </details>
+
+        <!-- Q4: Offline Operation -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q4.</span> <span data-i18n="faqQ4Title">Puis-je l'utiliser sans connexion Internet ?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ4Body">Oui. Avec un coffre conservé sur votre appareil, vous pouvez chiffrer des fichiers, les consulter et changer votre mot de passe sans Internet. Une connexion est nécessaire pour la sauvegarde sur Google Drive, la connexion à votre compte et la vérification de Pro. Pro continue de fonctionner jusqu'à 30 jours hors connexion après la dernière vérification réussie.</div>
+        </details>
+
+        <!-- Q5: Android & Chrome Shared Vault -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q5.</span> <span data-i18n="faqQ5Title">Comment ouvrir le même coffre sur mon téléphone et dans Chrome sur mon PC ?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ5Body">Conservez votre coffre dans votre propre Google Drive (Pro) ou sur un SSD externe USB-C, et connectez-vous avec le même compte Google dans l'application du téléphone et dans Chrome sur votre PC. Les mêmes fichiers s'ouvrent alors de l'autre côté, sans conversion ni nouveau chiffrement. Vous les déverrouillez avec votre mot de passe principal.</div>
+        </details>
+
+        <!-- Q6: Google Drive Disconnection -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q6.</span> <span data-i18n="faqQ6Title">Que se passe-t-il si la connexion est coupée pendant un envoi vers Google Drive ?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ6Body">Avec l'extension HiddenData de Chrome sur votre PC, si la connexion est coupée pendant l'envoi d'un gros fichier vers votre Google Drive, l'envoi ne repart pas de zéro : il reprend là où il s'était arrêté.</div>
+        </details>
+
+        <!-- Q7: Least Privilege Scope -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q7.</span> <span data-i18n="faqQ7Title">HiddenData peut-il voir les autres fichiers de mon Google Drive ?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ7Body">Non. HiddenData ne demande à Google que l'accès nécessaire pour gérer les fichiers qu'il a créés et ses propres réglages. Il ne peut ni ouvrir, ni modifier, ni supprimer les documents et photos déjà présents dans votre Drive, et il ne peut même pas vérifier s'ils existent.</div>
+        </details>
+
+        <!-- Q8: Lifetime Pro Licensing -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q8.</span> <span data-i18n="faqQ8Title">Pro ne se paie-t-il vraiment qu'une seule fois ?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ8Body">Oui. Pro est un paiement unique, valable à vie (US$8.99), sans abonnement. Pro vous donne plusieurs coffres, des dossiers, ainsi que le coffre et la sauvegarde sur Google Drive. Connectez-vous avec le même compte Google : il fonctionne aussi bien dans l'application du téléphone que dans Chrome sur votre PC. Un coffre est gratuit, sans limite sur le nombre de fichiers.</div>
+        </details>
+
+        <!-- Q9: Media Format Support -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q9.</span> <span data-i18n="faqQ9Title">Quels types de fichiers puis-je conserver ?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ9Body">Tous les fichiers peuvent être conservés chiffrés. Dans l'application, vous pouvez consulter directement photos, GIF et vidéos, et l'extension Chrome affiche aussi les PDF et les fichiers texte. La lecture peut varier selon l'appareil et le navigateur. Les fichiers comme les ZIP ou les documents Office s'ouvrent dans une autre application. Sur Android, ouvrir un fichier dans une autre application crée une copie temporaire, supprimée une fois que vous avez terminé.</div>
+        </details>
+
+        <!-- Q10: One-Touch Stealth Mode -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q10.</span> <span data-i18n="faqQ10Title">Que masque le mode furtif ?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ10Body">Dans un lieu fréquenté comme le métro ou un café, une simple pression masque vos vignettes pendant que vous parcourez votre coffre. L'ouverture d'un fichier affiche toujours son contenu. Les noms de fichiers ne sont pas masqués : gardez-le en tête.</div>
+        </details>
+
+        <!-- Q11: MasterSecret + Google appDataFolder Key Backup & Non-Logged-In Loss Risk -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q11.</span> <span data-i18n="faqQ11Title">Que se passe-t-il si je supprime l'application ou réinitialise mon téléphone sans m'être connecté à Google ?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ11Body">Si vous vous connectez avec Google, la clé de votre coffre est sauvegardée dans votre propre Google Drive. La sauvegarde de la clé est gratuite. Même si vous réinstallez l'application ou changez d'appareil, vous retrouvez votre clé en vous connectant avec le même compte Google, et vous pouvez ouvrir le même coffre. Si vous ne vous êtes pas connecté, la clé n'existe que sur cet appareil ou ce navigateur : après la suppression de l'application ou de l'extension, ou une réinitialisation des données, même le mot de passe exact ne permet plus d'ouvrir vos fichiers existants. Si vous oubliez votre mot de passe principal, personne ne peut le récupérer. La sauvegarde de vos fichiers sur Google Drive est une fonction Pro, et c'est vous qui envoyez les fichiers.</div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- Call to Action Box -->
+    <div style="background:var(--bg-card); border:1px solid var(--border-purple); border-radius:var(--radius-lg); padding:40px 32px; text-align:center; margin:60px 0 20px 0; box-shadow:var(--shadow-purple);">
+      <h3 style="font-size:1.8rem; font-weight:800; color:#FFFFFF; margin-bottom:12px;" data-i18n="ctaBoxTitle">Essayez-le gratuitement</h3>
+      <p style="font-size:1.05rem; color:var(--text-secondary); max-width:680px; margin:0 auto 28px auto;" data-i18n="ctaBoxDesc">Installez HiddenData depuis Google Play sur votre téléphone et l'extension Chrome sur votre PC. Un coffre est gratuit pour toujours, sans publicité ni abonnement.</p>
+      <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:16px;">
+        <a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          <span data-i18n="btnDownloadApkNow">Télécharger sur Google Play</span>
+        </a>
+        <a href="https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          <span data-i18n="btnChromeStoreNow">Installer l'extension Chrome</span>
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <img src="../icon-128.png" alt="HiddenData Logo" width="32" height="32" style="border-radius:8px;">
+            <span style="font-weight:800; font-size:1.15rem; color:#FFFFFF;">HiddenData</span>
+          </div>
+          <p class="footer-brand-desc" data-i18n="footerDesc">Un coffre-fort pour vos fichiers personnels, sans publicité ni abonnement. Chiffrez photos et documents, gardez-les sur votre propre Google Drive et ouvrez-les sur votre téléphone ou dans Chrome sur votre PC.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title" data-i18n="footerColProduct">Produit</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#features" class="footer-link" data-i18n="navFeatures">Fonctionnalités</a></li>
+            <li><a href="security-architecture.html" class="footer-link" data-i18n="navSecurity">Sécurité</a></li>
+            <li><a href="compare.html" class="footer-link" data-i18n="navCompare">Comparatif</a></li>
+            <li><a href="use-cases.html" class="footer-link" data-i18n="navUseCases">Cas d'usage</a></li>
+            <li><a href="release-notes.html" class="footer-link" data-i18n="navReleaseNotes">Notes de version</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="footer-link" target="_blank" rel="noopener noreferrer" data-i18n="footerPlayStore">Google Play</a></li>
+            <li><a href="index.html#chrome-ext" class="footer-link">Chrome Extension</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title" data-i18n="footerColLegal">Légal & Confiance</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html" class="footer-link" data-i18n="footerPrivacy">Politique de Confidentialité</a></li>
+            <li><a href="privacy.html#terms" class="footer-link" data-i18n="footerTerms">Conditions d'Utilisation & Remboursement</a></li>
+            <li><a href="security-architecture.html" class="footer-link" data-i18n="footerAudit">Livre blanc technique</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title" data-i18n="footerColSupport">Assistance</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:support@hiddendata.app" class="footer-link" data-i18n="footerEmail">Contact Développeur (support@hiddendata.app)</a></li>
+            <li><a href="https://github.com/truehoop81/truehoop81.github.io" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright" data-i18n="footerCopyright">© 2026 Équipe HiddenData. Tous droits réservés.</div>
+        <div class="footer-merchant-note" data-i18n="footerMerchant">Commerçant de Référence : Polar</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script: I18N Engine initialization -->
+  <script type="module">
+    import { PAGES_I18N } from "../i18n-pages.js";
+    import { initI18n } from "../i18n.js";
+    initI18n(PAGES_I18N);
+  </script>
+</body>
+</html>

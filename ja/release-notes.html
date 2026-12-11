@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T899BVJP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="pageTitle">リリースノート・更新履歴 | HiddenData 公式</title>
+  <meta name="description" content="HiddenData Chrome拡張機能および Android アプリのリリースノート・更新履歴。">
+  <link rel="canonical" href="https://hiddendata.app/ja/release-notes.html">
+  <link rel="alternate" hreflang="x-default" href="https://hiddendata.app/release-notes.html">
+  <link rel="alternate" hreflang="en" href="https://hiddendata.app/en/release-notes.html">
+  <link rel="alternate" hreflang="ko" href="https://hiddendata.app/ko/release-notes.html">
+  <link rel="alternate" hreflang="ja" href="https://hiddendata.app/ja/release-notes.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://hiddendata.app/zh-TW/release-notes.html">
+  <link rel="alternate" hreflang="es" href="https://hiddendata.app/es/release-notes.html">
+  <link rel="alternate" hreflang="de" href="https://hiddendata.app/de/release-notes.html">
+  <link rel="alternate" hreflang="fr" href="https://hiddendata.app/fr/release-notes.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://hiddendata.app/pt-BR/release-notes.html">
+  <link rel="icon" type="image/png" href="../icon-128.png">
+  <link rel="apple-touch-icon" href="../icon-128.png">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HiddenData">
+  <meta property="og:title" content="リリースノート・更新履歴 | HiddenData 公式">
+  <meta property="og:description" content="HiddenData Chrome拡張機能および Android アプリのリリースノート・更新履歴。">
+  <meta property="og:url" content="https://hiddendata.app/ja/release-notes.html">
+  <meta property="og:image" content="https://hiddendata.app/og-image-1200x630.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="HiddenData Release Notes and Version History">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="リリースノート・更新履歴 | HiddenData 公式">
+  <meta name="twitter:description" content="HiddenData Chrome拡張機能および Android アプリのリリースノート・更新履歴。">
+  <meta name="twitter:image" content="https://hiddendata.app/og-image-1200x630.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../pages.css">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://hiddendata.app/release-notes.html",
+    "name": "HiddenData Release Notes & Changelog",
+    "description": "Version history for HiddenData Chrome Extension and Android app.",
+    "url": "https://hiddendata.app/release-notes.html",
+    "inLanguage": ["en", "ko", "ja", "zh-TW", "es", "de", "fr", "pt-BR"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Ambient Glow Effects -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="../icon-128.png" alt="HiddenData Logo" class="brand-logo" width="38" height="38">
+        <span class="brand-text">HiddenData</span>
+      </a>
+
+      <!-- Desktop Navigation (>= 992px) -->
+      <nav class="desktop-nav" aria-label="Desktop Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html#features" class="nav-link" data-i18n="navFeatures">機能</a></li>
+          <li><a href="security-architecture.html" class="nav-link" data-i18n="navSecurity">セキュリティ</a></li>
+          <li><a href="compare.html" class="nav-link" data-i18n="navCompare">他社比較</a></li>
+          <li><a href="use-cases.html" class="nav-link" data-i18n="navUseCases">活用事例</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="nav-link nav-link-highlight" target="_blank" rel="noopener noreferrer" data-i18n="navGooglePlay">Google Play</a></li>
+          <li><a href="privacy.html" class="nav-link" data-i18n="navPrivacy">プライバシーポリシー</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions (Language, CTA, Hamburger Toggle) -->
+      <div class="header-actions">
+        <!-- 8 Language Switcher Dropdown -->
+        <div class="lang-switcher-wrapper">
+          <svg class="lang-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <select id="langSwitcher" class="lang-select" aria-label="Select Language">
+            <option value="en">English</option>
+            <option value="ko">한국어</option>
+            <option value="ja" selected>日本語</option>
+            <option value="zh_TW">繁體中文</option>
+            <option value="es">Español</option>
+            <option value="de">Deutsch</option>
+            <option value="fr">Français</option>
+            <option value="pt_BR">Português (BR)</option>
+          </select>
+          <svg class="lang-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </div>
+
+        <a href="https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj" class="btn btn-primary header-cta-btn" target="_blank" rel="noopener noreferrer" data-i18n="btnChromeStore">Chrome に追加</a>
+
+        <!-- Mobile Hamburger Toggle Button (< 992px) -->
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer / Overlay (< 992px) -->
+    <div class="mobile-nav-backdrop" id="mobileNavBackdrop" aria-hidden="true"></div>
+    <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation" aria-hidden="true">
+      <div class="mobile-nav-content">
+        <div class="mobile-nav-header">
+          <div class="mobile-nav-brand">
+            <img src="../icon-128.png" alt="HiddenData Logo" width="28" height="28" class="brand-logo">
+            <span class="brand-text">HiddenData</span>
+          </div>
+          <button type="button" class="mobile-nav-close" id="mobileNavClose" aria-label="Close navigation">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="index.html#features" class="mobile-nav-link" data-i18n="navFeatures">機能</a></li>
+          <li><a href="security-architecture.html" class="mobile-nav-link" data-i18n="navSecurity">セキュリティ</a></li>
+          <li><a href="compare.html" class="mobile-nav-link" data-i18n="navCompare">他社比較</a></li>
+          <li><a href="use-cases.html" class="mobile-nav-link" data-i18n="navUseCases">活用事例</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="mobile-nav-link mobile-nav-link-highlight" target="_blank" rel="noopener noreferrer" data-i18n="navGooglePlay">Google Play</a></li>
+          <li><a href="release-notes.html" class="mobile-nav-link active" data-i18n="navReleaseNotes">リリースノート</a></li>
+          <li><a href="index.html#pricing" class="mobile-nav-link" data-i18n="navPricing">料金プラン</a></li>
+          <li><a href="index.html#guide" class="mobile-nav-link" data-i18n="navGuide">Android連携ガイド</a></li>
+          <li><a href="index.html#faq" class="mobile-nav-link" data-i18n="navFaq">FAQ</a></li>
+          <li><a href="privacy.html" class="mobile-nav-link" data-i18n="navPrivacy">プライバシーポリシー</a></li>
+        </ul>
+        <div class="mobile-nav-actions">
+          <a href="https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj" class="btn btn-primary mobile-btn-install" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="21.17" y1="8" x2="12" y2="8"></line>
+              <line x1="3.95" y1="6.06" x2="8.54" y2="14"></line>
+              <line x1="10.88" y1="21.94" x2="15.46" y2="14"></line>
+            </svg>
+            <span data-i18n="btnChromeStore">Chrome に追加</span>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="btn btn-secondary mobile-btn-early" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="btnGooglePlay">Google Play で入手</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-badge" data-i18n="rnBadge">更新履歴 · VERSION HISTORY</div>
+      <h1 class="page-hero-title" data-i18n="rnHeroTitle">リリースノート</h1>
+      <p class="page-hero-subtitle" data-i18n="rnHeroSub">HiddenData Chrome拡張機能および Android アプリのセキュリティ更新、ストリーミング改善、不具合修正の履歴をご確認いただけます。</p>
+    </div>
+  </section>
+
+  <!-- Sticky Platform Filter Bar -->
+  <div class="release-filter-bar">
+    <div class="container release-filter-inner">
+      <div class="release-filter-tabs" role="tablist" data-i18n-attr="aria-label:filterLabel" aria-label="Filter releases by platform">
+        <button type="button" class="release-filter-tab is-active" role="tab" aria-selected="true" data-platform="all" data-i18n="filterAll">すべて</button>
+        <button type="button" class="release-filter-tab" role="tab" aria-selected="false" data-platform="android" data-i18n="filterAndroid">Android</button>
+        <button type="button" class="release-filter-tab" role="tab" aria-selected="false" data-platform="chrome" data-i18n="filterChrome">Chrome拡張機能</button>
+      </div>
+      <div class="release-count" id="releaseCount" aria-live="polite">
+        <span data-i18n="rnShowing">表示中</span> <strong id="releaseCountNum">4</strong> <span data-i18n="rnReleasesUnit">件のリリース</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Release Timeline Content -->
+  <main class="page-content container" style="max-width:960px; padding-top:40px; padding-bottom:80px;">
+    <div id="releaseTimeline" class="release-timeline" role="tabpanel">
+      <!-- RELEASE_NOTES_LIST_START -->
+<article class="release-card" id="android-1.0.39" data-platform="android" data-channel="stable">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-android">Android</span>
+      <span class="release-version">v1.0.39 <span class="release-version-code">(Build 39)</span></span>
+      <span class="release-channel-badge channel-stable">安定版</span>
+      <span class="release-latest-badge">最新</span>
+    </div>
+    <time class="release-date" datetime="2026-12-11">2026-12-11</time>
+  </div>
+  <h2 class="release-card-title">Google ログイン不具合の修正、Drive 設定確認のローディング画面、安定性の向上</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-improved">改善</span>
+  <ul class="release-items"><li>ログイン直後の Drive 設定の確認中にローディング画面を表示し、オフラインなどで確認に失敗した場合のみ案内と再試行を表示。</li><li>旧形式の Drive 設定にある以前のパスワード確認情報を保持し、安定性を向上。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-fixed">修正</span>
+  <ul class="release-items"><li>初回インストール後に Google でログインすると、ロック画面から進めなくなる問題を修正。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="release-action-link" target="_blank" rel="noopener noreferrer">Google Play →</a><a href="security-architecture.html" class="release-action-link">セキュリティ設計 →</a></div>
+</article>
+<article class="release-card" id="chrome-1.0.7" data-platform="chrome" data-channel="stable">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-chrome">Chrome拡張機能</span>
+      <span class="release-version">v1.0.7</span>
+      <span class="release-channel-badge channel-stable">安定版</span>
+      <span class="release-latest-badge">最新</span>
+    </div>
+    <time class="release-date" datetime="2026-12-11">2026-12-11</time>
+  </div>
+  <h2 class="release-card-title">フレームキャプチャ・区間 GIF 作成、下部固定バー、サイドパネルメニューの整理</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-added">追加</span>
+  <ul class="release-items"><li>アプリ内プレーヤーで現在のフレームのキャプチャと区間 GIF の作成に対応し、暗号化して保存。</li><li>GIF の区間を、スライダー 1 本と ±0.5 秒の微調整で簡単に選択。</li><li>画面下部の固定バーにロック／ステルスボタンと進行バーを配置。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-improved">改善</span>
+  <ul class="release-items"><li>サイドパネルのメニューをハンバーガーメニューに整理。</li><li>旧形式の Drive 設定にある以前のパスワード確認情報を保持し、安定性を向上。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj" class="release-action-link" target="_blank" rel="noopener noreferrer">Chrome ウェブストア →</a><a href="security-architecture.html" class="release-action-link">セキュリティ設計 →</a></div>
+</article>
+<article class="release-card" id="android-1.0.38" data-platform="android" data-channel="stable">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-android">Android</span>
+      <span class="release-version">v1.0.38 <span class="release-version-code">(Build 38)</span></span>
+      <span class="release-channel-badge channel-stable">安定版</span>
+    </div>
+    <time class="release-date" datetime="2026-12-10">2026-12-10</time>
+  </div>
+  <h2 class="release-card-title">動画プレーヤー横画面フルスクリーン、メモリ内フレームキャプチャ・区間 GIF 作成</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-added">追加</span>
+  <ul class="release-items"><li>アプリ内動画プレーヤーの横向き（全画面）切替およびイマーシブモードに対応（画面回転時も再生位置を維持）。</li><li>メモリ内での現在フレームキャプチャ：ギャラリーに平文のコピーを残さず、現在の金庫（ローカル・Google ドライブ）へ .jpg.enc として直接暗号化保存。</li><li>メモリ内での区間 GIF 作成：最大 5 秒・480px・10fps の軽量エンコーダーでクラウド・ローカル動画の区間を .gif.enc として直接暗号化保存。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="release-action-link" target="_blank" rel="noopener noreferrer">Google Play →</a><a href="security-architecture.html" class="release-action-link">セキュリティ設計 →</a></div>
+</article>
+<article class="release-card" id="android-1.0.37" data-platform="android" data-channel="stable">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-android">Android</span>
+      <span class="release-version">v1.0.37 <span class="release-version-code">(Build 37)</span></span>
+      <span class="release-channel-badge channel-stable">安定版</span>
+    </div>
+    <time class="release-date" datetime="2026-12-09">2026-12-09</time>
+  </div>
+  <h2 class="release-card-title">Google Drive ファイル名統一、簡易ロック・ダークテーマ UX 改善および Polar API 2026-10 対応</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-improved">改善</span>
+  <ul class="release-items"><li>Google Drive 暗号化ファイル名規則（enc_ 接頭辞を廃止）を統一し、Chrome との双方向重複処理ルールを整合。</li><li>簡易ロック（PIN）登録・変更モーダル UX を刷新し、Pro 購入画面下部の余白（Safe Area）を改善。</li><li>ダークテーマにおける入力欄の枠線・背景の視認性を向上。</li><li>Polar API ライセンス検証を API バージョン 2026-10 に対応。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-fixed">修正</span>
+  <ul class="release-items"><li>アプリ再インストール時のデフォルト保管庫 SAF 権限再接続に対応し、同一パスの重複登録を防止。</li><li>フォルダ完全削除時に内部ファイルのみ削除され空フォルダが残る不具合を修正。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="release-action-link" target="_blank" rel="noopener noreferrer">Google Play →</a><a href="security-architecture.html" class="release-action-link">セキュリティ設計 →</a></div>
+</article>
+<article class="release-card" id="chrome-1.0.6" data-platform="chrome" data-channel="stable">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-chrome">Chrome拡張機能</span>
+      <span class="release-version">v1.0.6</span>
+      <span class="release-channel-badge channel-stable">安定版</span>
+    </div>
+    <time class="release-date" datetime="2026-12-09">2026-12-09</time>
+  </div>
+  <h2 class="release-card-title">Google Drive ファイル名統一、パスワード変更の簡素化および Polar API 2026-10 対応</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-improved">改善</span>
+  <ul class="release-items"><li>Google Drive 暗号化ファイル名規則（enc_ 接頭辞を廃止）を統一し、一覧解析と双方向重複処理を改善。</li><li>マスターパスワード変更画面からローカル専用オプションを廃止し、Google Drive 自動同期に一本化。</li><li>Polar API ライセンス検証を API バージョン 2026-10 に対応。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj" class="release-action-link" target="_blank" rel="noopener noreferrer">Chrome ウェブストア →</a><a href="security-architecture.html" class="release-action-link">セキュリティ設計 →</a></div>
+</article>
+<article class="release-card" id="android-1.0.36" data-platform="android" data-channel="stable">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-android">Android</span>
+      <span class="release-version">v1.0.36 <span class="release-version-code">(Build 36)</span></span>
+      <span class="release-channel-badge channel-stable">安定版</span>
+    </div>
+    <time class="release-date" datetime="2026-12-06">2026-12-06</time>
+  </div>
+  <h2 class="release-card-title">Google Play 正式リリース、課金商品 ID 同期およびローカル鍵バックアップ案内 UX</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-added">追加</span>
+  <ul class="release-items"><li>Google Play ストア正式版リリース。</li><li>未ログイン時のローカル鍵消失警告と Google Drive 鍵バックアップ誘導 UX を追加。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-improved">改善</span>
+  <ul class="release-items"><li>Google Play アプリ内 Pro 課金商品 ID（lifetime_pro）およびクロスプラットフォーム検証ベクターを同期。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="release-action-link" target="_blank" rel="noopener noreferrer">Google Play →</a><a href="security-architecture.html" class="release-action-link">セキュリティ設計 →</a></div>
+</article>
+<article class="release-card" id="android-1.0.35" data-platform="android" data-channel="beta">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-android">Android</span>
+      <span class="release-version">v1.0.35 <span class="release-version-code">(Build 35)</span></span>
+      <span class="release-channel-badge channel-beta">ベータ</span>
+    </div>
+    <time class="release-date" datetime="2026-12-03">2026-12-03</time>
+  </div>
+  <h2 class="release-card-title">エクスプローラー機能強化、共有シートからの直接暗号化、Pro ライセンス原本検証</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-added">追加</span>
+  <ul class="release-items"><li>ファイル一覧の並び替え（名前／作成日の昇順・降順）を追加。</li><li>カテゴリフィルターバーの折りたたみ／展開に対応。</li><li>グリッド表示の 2・3・4 列切り替えに対応。</li><li>Android システム共有シートからの直接暗号化保存に対応。</li><li>移動・コピー時の既存サブフォルダ選択（Pro）に対応。</li><li>アプリ内での PC ライセンスキー直接入力・有効化を追加。</li><li>フォルダ一括バックアップ（Pro）および重複ファイル処理オプションを追加。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-improved">改善</span>
+  <ul class="release-items"><li>保管庫ロック解除中のローディング表示と二重入力防止を追加。</li><li>外付け USB/SSD の着脱時に保管庫状態を自動更新。</li><li>Google Play 公開鍵署名と Polar API による Pro ライセンス原本検証を強化。</li><li>大量（3,000件以上）選択および USB 接続時の安定性を向上。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-fixed">修正</span>
+  <ul class="release-items"><li>読み取り権限のない共有インテント保存時のクラッシュを防止。</li><li>外付け SSD サブフォルダ閲覧時にルートが再取得される不具合を修正。</li><li>Free ユーザーが転送先指定からサブフォルダを作成できた Pro ガード漏れを修正。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="release-action-link" target="_blank" rel="noopener noreferrer">Google Play →</a><a href="security-architecture.html" class="release-action-link">セキュリティ設計 →</a></div>
+</article>
+<article class="release-card" id="chrome-1.0.5" data-platform="chrome" data-channel="stable">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-chrome">Chrome拡張機能</span>
+      <span class="release-version">v1.0.5</span>
+      <span class="release-channel-badge channel-stable">安定版</span>
+    </div>
+    <time class="release-date" datetime="2026-12-03">2026-12-03</time>
+  </div>
+  <h2 class="release-card-title">Polar 原本検証、Android 連携ライセンス同期および最小権限の強化</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-added">追加</span>
+  <ul class="release-items"><li>Android アプリとの Google Drive appDataFolder によるクロスプラットフォーム Pro ライセンス原本同期に対応。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-improved">改善</span>
+  <ul class="release-items"><li>Pro ライセンス検証を Polar API による原本確認へ強化。</li><li>未使用の host_permissions 2件を削除し最小権限を徹底。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-fixed">修正</span>
+  <ul class="release-items"><li>画像ファイルの暗号化保存時にサムネイルが欠落する不具合を修正。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj" class="release-action-link" target="_blank" rel="noopener noreferrer">Chrome ウェブストア →</a><a href="security-architecture.html" class="release-action-link">セキュリティ設計 →</a></div>
+</article>
+<article class="release-card" id="android-1.0.34" data-platform="android" data-channel="beta">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-android">Android</span>
+      <span class="release-version">v1.0.34 <span class="release-version-code">(Build 34)</span></span>
+      <span class="release-channel-badge channel-beta">ベータ</span>
+    </div>
+    <time class="release-date" datetime="2026-11-29">2026-11-29</time>
+  </div>
+  <h2 class="release-card-title">Google Drive appDataFolder 同期とネイティブストリーミングの統合</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-added">追加</span>
+  <ul class="release-items"><li>マスター保管庫設定および Pro ライセンス状態を Google Drive の隔離領域(appDataFolder)で安全に同期（従来のルートファイルとの後方互換性を維持）。</li><li>Chrome 拡張機能と同じ単一ストリーム・ローカルミラー方式に Drive 暗号化動画再生を統一（暗号化ミラーを使用し、ディスクに平文コピーは作成しません）。</li><li>ナビゲーションドロワー下部にアプリバージョンを表示し、OAuth 再承認の例外処理を追加。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-improved">改善</span>
+  <ul class="release-items"><li>Android 16 (API 36) 対応の Google Drive 同期安定性とフォアグラウンドサービス (dataSync) の動作を強化。</li><li>他クライアントからログアウトしても Android の OAuth 認可が失われないよう保護。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-fixed">修正</span>
+  <ul class="release-items"><li>Drive 同期中の GoogleAuthRecoverableException を正しく伝播させ、再認証プロンプトが確実に表示されるよう修正。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="release-action-link" target="_blank" rel="noopener noreferrer">Google Play →</a><a href="security-architecture.html" class="release-action-link">セキュリティ設計 →</a></div>
+</article>
+<article class="release-card" id="chrome-1.0.4" data-platform="chrome" data-channel="stable">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-chrome">Chrome拡張機能</span>
+      <span class="release-version">v1.0.4</span>
+      <span class="release-channel-badge channel-stable">安定版</span>
+    </div>
+    <time class="release-date" datetime="2026-11-29">2026-11-29</time>
+  </div>
+  <h2 class="release-card-title">ネイティブインメモリ動画再生、再開可能アップロード、appDataFolder V2 同期</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-added">追加</span>
+  <ul class="release-items"><li>従来の MSE/mp4box 方式を廃止し、単一接続の OPFS ローカルミラーと即時 moov ヘッダ読込を備えたネイティブ &lt;video&gt; 仮想ストリームを導入。</li><li>リアルタイムのダウンロード・再生進捗表示およびワンクリックキャンセル機能を追加。</li><li>5MB 超の Google Drive ファイル向けに分割再開アップロード（Resumable Upload）とリアルタイム進捗バーを実装。</li><li>マスター保管庫設定と Pro ライセンス同期を Google Drive の隔離領域 (appDataFolder V2、後方互換) へ移行。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-improved">改善</span>
+  <ul class="release-items"><li>画像向けの 50MB メモリ保護を維持しつつ、50MB 超の大容量動画のサムネイル生成に対応。</li><li>Drive タブ切り替え時の不要な Pro ライセンス PATCH リクエストを削除。</li><li>ログアウト時にリモートトークンを失効させずローカルキャッシュのみを削除し、Android 側の OAuth 認可を保護。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-fixed">修正</span>
+  <ul class="release-items"><li>拡張機能再読み込み後のロック解除停止および保管庫ブックマーククリック時の早期タイムアウト不具合を修正。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj" class="release-action-link" target="_blank" rel="noopener noreferrer">Chrome ウェブストア →</a><a href="security-architecture.html" class="release-action-link">セキュリティ設計 →</a></div>
+</article>
+<article class="release-card" id="android-1.0.33" data-platform="android" data-channel="beta">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-android">Android</span>
+      <span class="release-version">v1.0.33 <span class="release-version-code">(Build 33)</span></span>
+      <span class="release-channel-badge channel-beta">ベータ</span>
+    </div>
+    <time class="release-date" datetime="2026-11-20">2026-11-20</time>
+  </div>
+  <h2 class="release-card-title">256ビットランダム MasterSecret、Drive KeySlot 同期、EncryptedSharedPreferences</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-added">追加</span>
+  <ul class="release-items"><li>暗号学的にランダムな 256ビット MasterSecret 生成の強制と、ローカル設定への EncryptedSharedPreferences 保存を適用。</li><li>GoogleDriveSyncManager にクロスプラットフォームの Drive KeySlot 同期およびアーカイブ済みキースロット対応を追加。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-improved">改善</span>
+  <ul class="release-items"><li>ローカル保管庫と Google Drive 保管庫のロック解除フローおよびマスターパスワード変更処理を統合。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-fixed">修正</span>
+  <ul class="release-items"><li>Google Drive 複数ファイルダウンロード時の重複ファイル名処理と file:// URI の不具合を修正。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="release-action-link" target="_blank" rel="noopener noreferrer">Google Play →</a></div>
+</article>
+<article class="release-card" id="chrome-1.0.3" data-platform="chrome" data-channel="stable">
+  <div class="release-card-header">
+    <div class="release-meta-left">
+      <span class="release-platform-badge platform-chrome">Chrome拡張機能</span>
+      <span class="release-version">v1.0.3</span>
+      <span class="release-channel-badge channel-stable">安定版</span>
+    </div>
+    <time class="release-date" datetime="2026-11-20">2026-11-20</time>
+  </div>
+  <h2 class="release-card-title">256ビットランダム MasterSecret、KeySlot 同期、分割進捗コントロール</h2>
+  <div class="release-categories">
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-added">追加</span>
+  <ul class="release-items"><li>key-slot-manager.js にて 256ビットランダム MasterSecret の生成強制とクロスプラットフォーム Drive KeySlot 同期を実装。</li><li>暗号化と転送のプログレスバーを左右に分割し、一時停止・再開・キャンセル操作を追加。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-improved">改善</span>
+  <ul class="release-items"><li>リリース ZIP パッケージ検証 (build_extension_zip.mjs) とユニットテスト網羅率を向上。</li></ul>
+</div>
+<div class="release-cat-group">
+  <span class="release-cat-badge cat-fixed">修正</span>
+  <ul class="release-items"><li>グリッド表示でファイル項目と選択チェックボックスの配置を整え、サムネイルのはみ出しを解消。</li><li>ロック解除時のサムネイル競合および Drive 複数ダウンロード時の file:// URI 不具合を修正。</li></ul>
+</div>
+  </div>
+<div class="release-card-links"><a href="https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj" class="release-action-link" target="_blank" rel="noopener noreferrer">Chrome ウェブストア →</a></div>
+</article>
+      <!-- RELEASE_NOTES_LIST_END -->
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <img src="../icon-128.png" alt="HiddenData Logo" width="32" height="32" style="border-radius:8px;">
+            <span style="font-weight:800; font-size:1.15rem; color:#FFFFFF;">HiddenData</span>
+          </div>
+          <p class="footer-brand-desc" data-i18n="footerDesc">広告もサブスクもない、個人ファイルの金庫。写真や書類を暗号化してご自身の Google ドライブ に保管し、スマートフォンでも PC の Chrome ブラウザでも開けます。</p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title" data-i18n="footerColProduct">製品</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#features" class="footer-link" data-i18n="navFeatures">機能</a></li>
+            <li><a href="security-architecture.html" class="footer-link" data-i18n="navSecurity">セキュリティ</a></li>
+            <li><a href="compare.html" class="footer-link" data-i18n="navCompare">他社比較</a></li>
+            <li><a href="use-cases.html" class="footer-link" data-i18n="navUseCases">活用事例</a></li>
+            <li><a href="release-notes.html" class="footer-link" data-i18n="navReleaseNotes">リリースノート</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="footer-link" target="_blank" rel="noopener noreferrer" data-i18n="footerPlayStore">Google Play</a></li>
+            <li><a href="index.html#chrome-ext" class="footer-link">Chrome Extension</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title" data-i18n="footerColLegal">法的情報と信頼</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html" class="footer-link" data-i18n="footerPrivacy">プライバシーポリシー</a></li>
+            <li><a href="privacy.html#terms" class="footer-link" data-i18n="footerTerms">利用規約と返金ポリシー</a></li>
+            <li><a href="security-architecture.html" class="footer-link" data-i18n="footerAudit">技術ホワイトペーパー</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title" data-i18n="footerColSupport">サポート</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:support@hiddendata.app" class="footer-link" data-i18n="footerEmail">開発者へのお問い合わせ (support@hiddendata.app)</a></li>
+            <li><a href="https://github.com/truehoop81/truehoop81.github.io" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright" data-i18n="footerCopyright">© 2026 HiddenData Team. All rights reserved.</div>
+        <div class="footer-merchant-note" data-i18n="footerMerchant">販売代行会社 (Merchant of Record): Polar</div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { RELEASE_NOTES_I18N } from "../i18n-release-notes.js";
+    import { initI18n } from "../i18n.js";
+    import { RELEASE_NOTES_DATA } from "../release-notes-data.js";
+    import {
+      filterReleases,
+      normalizePlatformFilter,
+      renderReleaseNotesList,
+    } from "../release-notes-renderer.js";
+
+    const i18nApi = initI18n(RELEASE_NOTES_I18N);
+
+    function getActiveDictKey() {
+      const docLang = i18nApi.getCurrentLang();
+      if (docLang === "zh-TW") return "zh_TW";
+      if (docLang === "pt-BR") return "pt_BR";
+      return RELEASE_NOTES_I18N[docLang] ? docLang : "en";
+    }
+
+    const tabs = Array.from(document.querySelectorAll('.release-filter-tab[role="tab"]'));
+    const timelineEl = document.getElementById("releaseTimeline");
+    const countNumEl = document.getElementById("releaseCountNum");
+
+    let activePlatform = "all";
+    try {
+      const params = new URLSearchParams(window.location.search);
+      activePlatform = normalizePlatformFilter(params.get("platform"));
+    } catch (_) {}
+
+    function applyFilter(platform, syncUrl = false) {
+      activePlatform = normalizePlatformFilter(platform);
+      const langKey = getActiveDictKey();
+      const dict = RELEASE_NOTES_I18N[langKey] || RELEASE_NOTES_I18N.en;
+      const filtered = filterReleases(RELEASE_NOTES_DATA, activePlatform);
+
+      tabs.forEach((tab) => {
+        const isSelected = tab.dataset.platform === activePlatform;
+        tab.classList.toggle("is-active", isSelected);
+        tab.setAttribute("aria-selected", String(isSelected));
+        tab.setAttribute("tabindex", isSelected ? "0" : "-1");
+      });
+
+      if (timelineEl) {
+        timelineEl.innerHTML = renderReleaseNotesList(filtered, dict, langKey);
+      }
+      if (countNumEl) {
+        countNumEl.textContent = String(filtered.length);
+      }
+
+      if (syncUrl) {
+        try {
+          const url = new URL(window.location.href);
+          if (activePlatform === "all") {
+            url.searchParams.delete("platform");
+          } else {
+            url.searchParams.set("platform", activePlatform);
+          }
+          window.history.replaceState({}, "", url.toString());
+        } catch (_) {}
+      }
+    }
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener("click", () => {
+        applyFilter(tab.dataset.platform || "all", true);
+      });
+      tab.addEventListener("keydown", (e) => {
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        e.preventDefault();
+        const delta = e.key === "ArrowRight" ? 1 : -1;
+        const nextTab = tabs[(idx + delta + tabs.length) % tabs.length];
+        if (nextTab) {
+          nextTab.focus();
+          applyFilter(nextTab.dataset.platform || "all", true);
+        }
+      });
+    });
+
+    applyFilter(activePlatform, false);
+  </script>
+</body>
+</html>

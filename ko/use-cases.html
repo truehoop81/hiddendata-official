@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T899BVJP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="useCasesPageTitle">HiddenData 활용 사례와 자주 묻는 질문</title>
+  <meta name="description" content="HiddenData 활용 사례: 공용 PC 에서 개인 파일 보기, 내 Google Drive 백업과 새 폰 복구, 폰과 PC Chrome 브라우저에서 같은 금고 열기, 자주 묻는 질문.">
+  <link rel="canonical" href="https://hiddendata.app/ko/use-cases.html">
+  <link rel="alternate" hreflang="x-default" href="https://hiddendata.app/use-cases.html">
+  <link rel="alternate" hreflang="en" href="https://hiddendata.app/en/use-cases.html">
+  <link rel="alternate" hreflang="ko" href="https://hiddendata.app/ko/use-cases.html">
+  <link rel="alternate" hreflang="ja" href="https://hiddendata.app/ja/use-cases.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://hiddendata.app/zh-TW/use-cases.html">
+  <link rel="alternate" hreflang="es" href="https://hiddendata.app/es/use-cases.html">
+  <link rel="alternate" hreflang="de" href="https://hiddendata.app/de/use-cases.html">
+  <link rel="alternate" hreflang="fr" href="https://hiddendata.app/fr/use-cases.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://hiddendata.app/pt-BR/use-cases.html">
+  <link rel="icon" type="image/png" href="../icon-128.png">
+  <link rel="apple-touch-icon" href="../icon-128.png">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HiddenData">
+  <meta property="og:title" content="HiddenData 활용 사례와 자주 묻는 질문">
+  <meta property="og:description" content="HiddenData 활용 사례: 공용 PC 에서 개인 파일 보기, 내 Google Drive 백업과 새 폰 복구, 폰과 PC Chrome 브라우저에서 같은 금고 열기, 자주 묻는 질문.">
+  <meta property="og:url" content="https://hiddendata.app/ko/use-cases.html">
+  <meta property="og:image" content="https://hiddendata.app/og-image-1200x630.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="HiddenData Real-World Use Cases &amp; Technical FAQ">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HiddenData 활용 사례와 자주 묻는 질문">
+  <meta name="twitter:description" content="HiddenData 활용 사례: 공용 PC 에서 개인 파일 보기, 내 Google Drive 백업과 새 폰 복구, 폰과 PC Chrome 브라우저에서 같은 금고 열기, 자주 묻는 질문.">
+  <meta name="twitter:image" content="https://hiddendata.app/og-image-1200x630.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../pages.css">
+
+  <!-- JSON-LD Structured Data: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is left on my device when I view a file?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "While you view photos, GIFs and videos, the file is unlocked in memory only for as long as you view it. If you save a file yourself (for example with decrypt-and-save in Chrome), that copy stays on your device. On Android, opening a file in another app creates a temporary copy, which is deleted when you are done. Operating-system behavior such as swap files is outside HiddenData's control."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "If I forget my master password, is there really no way to recover it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, there is no way to recover it. Your password never leaves your device and we keep no recovery key, so even HiddenData cannot open your files. That also means there is no secret way in. Please write your master password down and keep it somewhere safe."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I view large videos and animated GIFs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. A large video is not unlocked all at once. Only the part you are watching is unlocked, and when you skip ahead it jumps straight to that spot. Videos in your Google Drive are fetched only as needed. How smooth playback is depends on your device, your connection, and the video formats your browser or phone supports."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use it without an internet connection?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. A vault kept on your device lets you encrypt files, view them and change your password with no internet. You need a connection for Google Drive backup, signing in and the Pro check. Pro keeps working for up to 30 days offline after the last successful check."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I open the same vault on my phone and in Chrome on my PC?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Keep your vault on your own Google Drive (Pro) or a USB-C external SSD, and sign in with the same Google account in the phone app and in Chrome on your PC. The same files then open on the other side, with no converting or re-encrypting. You unlock them with your master password."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if my internet drops while uploading to Google Drive?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In the HiddenData extension in Chrome on your PC, a large file you are uploading to your Google Drive does not start over if the connection drops. It picks up where it stopped."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can HiddenData see the other files in my Google Drive?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. HiddenData asks Google only for the access it needs to handle the files it created and its own settings. It cannot open, change or delete the documents and photos already in your Drive, and it cannot even check whether they exist."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I really pay for Pro only once?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Pro is a one-time payment for life (US$8.99), with no subscription. Pro gives you multiple vaults, folders, and Google Drive vault and backup. Sign in with the same Google account and it works in both the phone app and Chrome on your PC. One vault is free, with no limit on the number of files."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What kinds of files can I store?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Any file can be stored encrypted. In the app you can view photos, GIFs and videos directly, and the Chrome extension also shows PDFs and text files. Playback can vary by device and browser. Files such as ZIPs and Office documents open in another app. On Android, opening a file in another app creates a temporary copy, which is deleted when you are done."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does stealth mode hide?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In a crowded place such as a train or café, one tap hides your thumbnails while you browse your vault. Opening a file still shows its contents. File names are not hidden, so keep that in mind."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if I delete the app or reset my phone without signing in to Google?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If you sign in with Google, your vault's key is backed up to your own Google Drive. Key backup is free. Even if you reinstall the app or switch devices, signing in with the same Google account gets your key back so you can open the same vault. If you did not sign in, the key exists only on that device or browser, so after deleting the app or extension or resetting your data, even the exact password cannot open your existing files. If you forget your master password, nobody can recover it. Backing up your files to Google Drive is a Pro feature, and you upload them yourself."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Ambient Glow Effects -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="../icon-128.png" alt="HiddenData Logo" class="brand-logo" width="38" height="38">
+        <span class="brand-text">HiddenData</span>
+      </a>
+
+      <!-- Desktop Navigation (>= 992px) -->
+      <nav class="desktop-nav" aria-label="Desktop Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html#features" class="nav-link" data-i18n="navFeatures">기능 소개</a></li>
+          <li><a href="security-architecture.html" class="nav-link" data-i18n="navSecurity">보안</a></li>
+          <li><a href="compare.html" class="nav-link" data-i18n="navCompare">비교</a></li>
+          <li><a href="use-cases.html" class="nav-link active" data-i18n="navUseCases">활용 사례</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="nav-link nav-link-highlight" target="_blank" rel="noopener noreferrer" data-i18n="navGooglePlay">Google Play</a></li>
+          <li><a href="privacy.html" class="nav-link" data-i18n="navPrivacy">개인정보처리방침</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions (Language, Hamburger Toggle) -->
+      <div class="header-actions">
+        <!-- 8 Language Switcher Dropdown -->
+        <div class="lang-switcher-wrapper">
+          <svg class="lang-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <select id="langSwitcher" class="lang-select" aria-label="Select Language">
+            <option value="en">English</option>
+            <option value="ko" selected>한국어</option>
+            <option value="ja">日本語</option>
+            <option value="zh_TW">繁體中文</option>
+            <option value="es">Español</option>
+            <option value="de">Deutsch</option>
+            <option value="fr">Français</option>
+            <option value="pt_BR">Português (BR)</option>
+          </select>
+          <svg class="lang-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </div>
+
+        <!-- Mobile Hamburger Toggle Button (< 992px) -->
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer / Overlay (< 992px) -->
+    <div class="mobile-nav-backdrop" id="mobileNavBackdrop" aria-hidden="true"></div>
+    <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation" aria-hidden="true">
+      <div class="mobile-nav-content">
+        <div class="mobile-nav-header">
+          <div class="mobile-nav-brand">
+            <img src="../icon-128.png" alt="HiddenData Logo" width="28" height="28" class="brand-logo">
+            <span class="brand-text">HiddenData</span>
+          </div>
+          <button type="button" class="mobile-nav-close" id="mobileNavClose" aria-label="Close navigation">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="index.html#features" class="mobile-nav-link" data-i18n="navFeatures">기능 소개</a></li>
+          <li><a href="security-architecture.html" class="mobile-nav-link" data-i18n="navSecurity">보안</a></li>
+          <li><a href="compare.html" class="mobile-nav-link" data-i18n="navCompare">비교</a></li>
+          <li><a href="use-cases.html" class="mobile-nav-link active" data-i18n="navUseCases">활용 사례</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="mobile-nav-link mobile-nav-link-highlight" target="_blank" rel="noopener noreferrer" data-i18n="navGooglePlay">Google Play</a></li>
+          <li><a href="release-notes.html" class="mobile-nav-link" data-i18n="navReleaseNotes">릴리즈 노트</a></li>
+          <li><a href="index.html#pricing" class="mobile-nav-link" data-i18n="navPricing">요금제</a></li>
+          <li><a href="index.html#guide" class="mobile-nav-link" data-i18n="navGuide">Android 연동 가이드</a></li>
+          <li><a href="index.html#faq" class="mobile-nav-link" data-i18n="navFaq">FAQ</a></li>
+          <li><a href="privacy.html" class="mobile-nav-link" data-i18n="navPrivacy">개인정보처리방침</a></li>
+        </ul>
+        <div class="mobile-nav-actions">
+          <a href="https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj" class="btn btn-primary mobile-btn-install" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="21.17" y1="8" x2="12" y2="8"></line>
+              <line x1="3.95" y1="6.06" x2="8.54" y2="14"></line>
+              <line x1="10.88" y1="21.94" x2="15.46" y2="14"></line>
+            </svg>
+            <span data-i18n="btnChromeStore">Chrome 웹스토어에서 설치</span>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="btn btn-secondary mobile-btn-early" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="btnGooglePlay">Google Play에서 설치</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Sticky Subpage Navigation -->
+  <div class="subpage-nav-bar">
+    <div class="container subpage-nav-inner">
+      <ul class="toc-pills">
+        <li><a href="#scenarios" class="toc-pill-link" data-i18n="tocUcScenarios">1. 활용 사례</a></li>
+        <li><a href="#case1" class="toc-pill-link" data-i18n="tocUcCase1">2. 회사·공용 PC 에서</a></li>
+        <li><a href="#case2" class="toc-pill-link" data-i18n="tocUcCase2">3. Google Drive 백업·복구</a></li>
+        <li><a href="#case3" class="toc-pill-link" data-i18n="tocUcCase3">4. 폰과 PC Chrome, 같은 금고</a></li>
+        <li><a href="#case4" class="toc-pill-link" data-i18n="tocUcCase4">5. 중요한 문서 보관</a></li>
+        <li><a href="#faq" class="toc-pill-link" data-i18n="tocUcFaq">6. 자주 묻는 질문</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div class="page-hero-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+        <span data-i18n="useCasesBadge">이럴 때 쓰세요</span>
+      </div>
+
+      <h1 class="page-hero-title">
+        <span data-i18n="useCasesHeroTitle1">이런 때, HiddenData</span><br>
+        <span class="gradient-text-purple" data-i18n="useCasesHeroTitle2">그리고 자주 묻는 질문</span>
+      </h1>
+
+      <p class="page-hero-subtitle" data-i18n="useCasesHeroSub">중요한 사진과 문서를 암호화해 보관하고, 폰과 PC Chrome 브라우저에서 열고, 내 Google Drive 에 백업하는 방법을 사례로 소개합니다.</p>
+
+      <div class="page-meta-bar">
+        <span class="page-meta-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          <span data-i18n="useCasesMetaScenarios">활용 사례 4가지</span>
+        </span>
+        <span class="page-meta-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          <span data-i18n="useCasesMetaQuestions">자주 묻는 질문</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main class="container whitepaper-article">
+
+    <!-- Section 1: 4 Core Use Cases Grid -->
+    <section id="scenarios" class="wp-section">
+      <div class="wp-section-header">
+        <span class="wp-section-num">01.</span>
+        <h2 class="wp-section-title" data-i18n="ucSec1Title">이럴 때 편합니다</h2>
+      </div>
+
+      <div class="scenario-grid">
+
+        <!-- Case 1: Shared / Work PC viewing -->
+        <div id="case1" class="scenario-card">
+          <div class="scenario-icon-wrapper">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <h3 class="scenario-title" data-i18n="ucCase1Title">1. 회사·공용 PC 에서도 마음 편하게</h3>
+          <p class="scenario-desc" data-i18n="ucCase1Desc">남의 눈이 닿는 PC 에서 개인 사진을 열기는 불안합니다. HiddenData 는 Chrome 사이드 패널에서 열어, 보는 동안에만 메모리에서 풀어서 보여 줍니다. 파일을 직접 저장하면 그 PC 에 남으니 저장은 신중히 하세요.</p>
+
+          <div class="scenario-steps-box">
+            <div class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-text" data-i18n="ucCase1Step1">사이드 패널 열기: Chrome 에서 HiddenData 아이콘을 눌러 사이드 패널을 엽니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-text" data-i18n="ucCase1Step2">마스터 비밀번호 입력: 비밀번호를 입력해 금고를 엽니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-text" data-i18n="ucCase1Step3"><strong>바로 감상:</strong> 사진·GIF·영상을 패널 안에서 바로 봅니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">4</span>
+              <div class="step-text" data-i18n="ucCase1Step4"><strong>닫으면 끝:</strong> 패널을 닫으면 화면에서 사라집니다.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 2: Zero-Knowledge Google Drive Media Backup -->
+        <div id="case2" class="scenario-card">
+          <div class="scenario-icon-wrapper" style="background:rgba(0, 229, 255, 0.12); border-color:rgba(0, 229, 255, 0.35); color:var(--neon-cyan);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
+          </div>
+          <h3 class="scenario-title" data-i18n="ucCase2Title">2. 내 Google Drive 에 백업하고 새 폰에서 복구</h3>
+          <p class="scenario-desc" data-i18n="ucCase2Desc">폰을 바꾸거나 잃어버리면 숨겨 둔 파일도 함께 사라지기 쉽습니다. HiddenData 는 파일을 암호화해 내 Google Drive 에 백업하고, 새 폰에서 같은 Google 계정으로 로그인하면 그대로 복구합니다. Drive 안의 파일은 암호문이라 AI 도구도 내용을 읽을 수 없습니다. (Google Drive 백업은 Pro)</p>
+
+          <div class="scenario-steps-box">
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-cyan);">1</span>
+              <div class="step-text" data-i18n="ucCase2Step1">파일 고르기: 폰 갤러리나 PC 폴더에서 보호할 파일을 고릅니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-cyan);">2</span>
+              <div class="step-text" data-i18n="ucCase2Step2">기기에서 암호화: 파일은 내 기기에서 먼저 AES-256 으로 암호화됩니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-cyan);">3</span>
+              <div class="step-text" data-i18n="ucCase2Step3">내 Drive 에 올리기: 암호화된 파일이 내 Google Drive 에 올라갑니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-cyan);">4</span>
+              <div class="step-text" data-i18n="ucCase2Step4"><strong>새 폰에서 복구:</strong> 새 폰에서 같은 Google 계정으로 로그인해 올려 둔 파일을 다시 내려받아 엽니다.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 3: Mobile to PC Seamless Sync -->
+        <div id="case3" class="scenario-card">
+          <div class="scenario-icon-wrapper" style="background:rgba(255, 215, 0, 0.12); border-color:var(--border-gold); color:var(--accent-gold);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+          </div>
+          <h3 class="scenario-title" data-i18n="ucCase3Title">3. 폰에서 숨긴 파일을 PC Chrome 브라우저 큰 화면으로</h3>
+          <p class="scenario-desc" data-i18n="ucCase3Desc">폰의 작은 화면만 쓰기엔 답답하셨죠? Android 앱과 PC Chrome 확장은 하나의 서비스입니다. 같은 Google 계정으로 로그인하면 같은 금고를 양쪽에서 열 수 있습니다.</p>
+
+          <div class="scenario-steps-box">
+            <div class="step-item">
+              <span class="step-num" style="background:var(--accent-gold); color:#000;">1</span>
+              <div class="step-text" data-i18n="ucCase3Step1">폰에서 담기: Android 앱에서 사진이나 파일을 금고에 넣습니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--accent-gold); color:#000;">2</span>
+              <div class="step-text" data-i18n="ucCase3Step2"><strong>Drive 나 외장 SSD 로 옮기기:</strong> 내 Google Drive 에 올리거나, USB-C 외장 SSD 에 보관합니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--accent-gold); color:#000;">3</span>
+              <div class="step-text" data-i18n="ucCase3Step3">PC 에서 열기: Chrome 사이드 패널을 열고 같은 Google 계정으로 로그인한 뒤 마스터 비밀번호를 입력합니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--accent-gold); color:#000;">4</span>
+              <div class="step-text" data-i18n="ucCase3Step4"><strong>같은 금고:</strong> 폰에서 담은 파일을 PC Chrome 브라우저 큰 화면에서 바로 봅니다.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 4: Sensitive Creative & Personal Assets -->
+        <div id="case4" class="scenario-card">
+          <div class="scenario-icon-wrapper" style="background:rgba(0, 230, 118, 0.12); border-color:rgba(0, 230, 118, 0.35); color:var(--neon-green);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          </div>
+          <h3 class="scenario-title" data-i18n="ucCase4Title">4. 중요한 문서와 작업물을 오래 보관</h3>
+          <p class="scenario-desc" data-i18n="ucCase4Desc">신분증 사본, 계약서, 세무 서류, 포트폴리오 원본처럼 오래 두고 쓸 파일이 있다면 구독료 걱정 없이 보관하세요. Pro 는 평생 한 번만 결제합니다.</p>
+
+          <div class="scenario-steps-box">
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-green); color:#000;">1</span>
+              <div class="step-text" data-i18n="ucCase4Step1">외장 SSD 연결: USB-C 외장 SSD 를 연결해 금고 위치로 고릅니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-green); color:#000;">2</span>
+              <div class="step-text" data-i18n="ucCase4Step2"><strong>한꺼번에 암호화:</strong> 많은 파일을 한 번에 골라 암호화합니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-green); color:#000;">3</span>
+              <div class="step-text" data-i18n="ucCase4Step3"><strong>폴더로 정리:</strong> Pro 에서는 금고 안에 폴더를 만들어 파일을 정리합니다.</div>
+            </div>
+            <div class="step-item">
+              <span class="step-num" style="background:var(--neon-green); color:#000;">4</span>
+              <div class="step-text" data-i18n="ucCase4Step4">평생 한 번만 결제: 한 번 결제하면 휴대폰 앱과 PC Chrome 브라우저 모두에서 구독 없이 쓸 수 있습니다.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 2: Extended Technical FAQ (10 Detailed Items) -->
+    <section id="faq" class="wp-section">
+      <div class="wp-section-header">
+        <span class="wp-section-num">02.</span>
+        <h2 class="wp-section-title" data-i18n="ucSec2Title">자주 묻는 질문</h2>
+      </div>
+
+      <p class="wp-p" data-i18n="ucSec2P1">파일 보기, 비밀번호, 오프라인 사용, 클라우드 보관에 대해 많이 묻는 질문입니다.</p>
+
+      <div class="faq-accordion-group">
+
+        <!-- Q1: In-memory viewing -->
+        <details class="faq-item" open>
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q1.</span> <span data-i18n="faqQ1Title">파일을 볼 때 기기에는 무엇이 남나요?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ1Body">사진·GIF·영상을 볼 때 파일은 보는 동안에만 메모리에서 풀립니다. 파일을 직접 저장하면(Chrome 의 복호화 저장 등) 그 사본은 기기에 남습니다. Android 에서 파일을 다른 앱으로 열면 임시 사본이 만들어지며, 사용이 끝나면 삭제됩니다. 스왑 파일처럼 운영체제가 따로 하는 동작은 HiddenData 가 통제할 수 없습니다.</div>
+        </details>
+
+        <!-- Q2: Master Password Recovery -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q2.</span> <span data-i18n="faqQ2Title">마스터 비밀번호를 잊으면 정말 복구할 방법이 없나요?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ2Body">네, 복구할 방법이 없습니다. 비밀번호는 기기 밖으로 나가지 않고, 복구용 열쇠도 따로 보관하지 않아서 HiddenData 도 파일을 열 수 없습니다. 몰래 열 수 있는 통로가 없다는 뜻이기도 합니다. 마스터 비밀번호는 안전한 곳에 꼭 적어 두세요.</div>
+        </details>
+
+        <!-- Q3: 4K 60fps & GIF Performance -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q3.</span> <span data-i18n="faqQ3Title">큰 영상이나 움직이는 GIF 도 볼 수 있나요?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ3Body">네. 큰 영상은 전체를 한꺼번에 풀지 않고 보는 부분만 풀어서 재생하고, 재생 위치를 옮겨도 그 부분으로 바로 이동합니다. Google Drive 에 올린 영상도 필요한 부분만 가져옵니다. 매끄러운 정도는 기기, 인터넷 환경, 브라우저·휴대폰이 지원하는 영상 형식에 따라 달라집니다.</div>
+        </details>
+
+        <!-- Q4: Offline Operation -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q4.</span> <span data-i18n="faqQ4Title">인터넷이 없어도 쓸 수 있나요?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ4Body">네. 기기에 보관한 금고는 인터넷 없이도 파일을 암호화하고, 보고, 비밀번호를 바꿀 수 있습니다. 인터넷은 Google Drive 백업, 로그인, Pro 사용 확인에 필요합니다. Pro 는 마지막 확인 뒤 인터넷이 없어도 최대 30일까지 그대로 쓸 수 있습니다.</div>
+        </details>
+
+        <!-- Q5: Android & Chrome Shared Vault -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q5.</span> <span data-i18n="faqQ5Title">휴대폰과 PC Chrome 브라우저에서 같은 금고를 어떻게 열 수 있나요?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ5Body">금고를 내 Google Drive(Pro)나 USB-C 외장 SSD 에 보관하고, 휴대폰 앱과 PC Chrome 브라우저에서 같은 Google 계정으로 로그인하세요. 그러면 같은 파일을 변환하거나 다시 암호화하지 않고 반대편에서도 열 수 있습니다. 열 때는 마스터 비밀번호를 입력합니다.</div>
+        </details>
+
+        <!-- Q6: Google Drive Disconnection -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q6.</span> <span data-i18n="faqQ6Title">Google Drive 에 올리다가 인터넷이 끊기면 어떻게 되나요?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ6Body">PC Chrome 브라우저의 HiddenData 확장은 큰 파일을 내 Google Drive 에 올리다 연결이 끊겨도 처음부터 다시 올리지 않습니다. 멈춘 곳에서 이어서 올립니다.</div>
+        </details>
+
+        <!-- Q7: Least Privilege Scope -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q7.</span> <span data-i18n="faqQ7Title">HiddenData 가 내 Google Drive 의 다른 파일도 볼 수 있나요?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ7Body">아니요. HiddenData 는 자신이 만든 파일과 자기 설정만 다룰 수 있도록 Google 에 꼭 필요한 권한만 요청합니다. 내 Drive 에 이미 있는 문서나 사진은 열거나 바꾸거나 지울 수 없고, 있는지 확인하는 것도 할 수 없습니다.</div>
+        </details>
+
+        <!-- Q8: Lifetime Pro Licensing -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q8.</span> <span data-i18n="faqQ8Title">Pro 는 정말 한 번만 결제하면 되나요?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ8Body">네. 구독 없이 평생 1회 결제(US$8.99 기준)입니다. Pro 에서는 여러 금고, 폴더 정리, Google Drive 금고·백업을 쓸 수 있습니다. 같은 Google 계정으로 로그인하면 휴대폰 앱과 PC Chrome 브라우저 모두에서 Pro 를 쓸 수 있고, 금고 1개는 파일 수 제한 없이 무료입니다.</div>
+        </details>
+
+        <!-- Q9: Media Format Support -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q9.</span> <span data-i18n="faqQ9Title">어떤 파일을 보관할 수 있나요?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ9Body">모든 파일을 암호화해 보관할 수 있습니다. 앱 안에서는 사진·GIF·영상을 바로 볼 수 있고, Chrome 확장에서는 PDF·텍스트 파일도 볼 수 있습니다. 재생 여부는 기기와 브라우저에 따라 달라질 수 있습니다. ZIP·Office 문서 같은 파일은 다른 앱으로 엽니다. Android 에서 파일을 다른 앱으로 열면 임시 사본이 만들어지며, 사용이 끝나면 삭제됩니다.</div>
+        </details>
+
+        <!-- Q10: One-Touch Stealth Mode -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q10.</span> <span data-i18n="faqQ10Title">스텔스 모드를 켜면 무엇이 가려지나요?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ10Body">지하철이나 카페처럼 사람이 많은 곳에서 금고를 둘러볼 때, 버튼 하나로 썸네일을 가립니다. 파일을 열면 내용은 그대로 보입니다. 파일 이름은 가려지지 않으니 참고하세요.</div>
+        </details>
+
+        <!-- Q11: MasterSecret + Google appDataFolder Key Backup & Non-Logged-In Loss Risk -->
+        <details class="faq-item">
+          <summary class="faq-trigger">
+            <span><span class="faq-q-badge">Q11.</span> <span data-i18n="faqQ11Title">Google 로그인 없이 앱을 지우거나 폰을 초기화하면 어떻게 되나요?</span></span>
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="faq-body" data-i18n="faqQ11Body">Google 로 로그인해 두면 금고 열쇠가 내 Google Drive 에 백업됩니다. 열쇠 백업은 무료입니다. 앱을 다시 설치하거나 새 기기로 바꿔도 같은 Google 계정으로 로그인하면 열쇠를 되찾아 같은 금고를 열 수 있습니다. 로그인하지 않았다면 열쇠가 그 기기나 브라우저에만 있어서, 앱이나 확장을 지우거나 데이터를 초기화하면 비밀번호를 정확히 기억해도 기존 파일을 열 수 없습니다. 마스터 비밀번호를 잊은 경우에는 누구도 복구할 수 없습니다. 파일을 Google Drive 에 백업하는 것은 Pro 기능이며, 올릴 파일은 직접 올려야 합니다.</div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- Call to Action Box -->
+    <div style="background:var(--bg-card); border:1px solid var(--border-purple); border-radius:var(--radius-lg); padding:40px 32px; text-align:center; margin:60px 0 20px 0; box-shadow:var(--shadow-purple);">
+      <h3 style="font-size:1.8rem; font-weight:800; color:#FFFFFF; margin-bottom:12px;" data-i18n="ctaBoxTitle">무료로 먼저 써 보세요</h3>
+      <p style="font-size:1.05rem; color:var(--text-secondary); max-width:680px; margin:0 auto 28px auto;" data-i18n="ctaBoxDesc">휴대폰에는 Google Play 의 HiddenData 를, PC 에는 Chrome 확장을 설치하세요. 금고 1개는 평생 무료이고, 광고도 구독도 없습니다.</p>
+      <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:16px;">
+        <a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          <span data-i18n="btnDownloadApkNow">Google Play에서 지금 다운로드</span>
+        </a>
+        <a href="https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          <span data-i18n="btnChromeStoreNow">Chrome 확장 프로그램 설치</span>
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <img src="../icon-128.png" alt="HiddenData Logo" width="32" height="32" style="border-radius:8px;">
+            <span style="font-weight:800; font-size:1.15rem; color:#FFFFFF;">HiddenData</span>
+          </div>
+          <p class="footer-brand-desc" data-i18n="footerDesc">광고도 구독도 없는 개인 파일 금고. 사진과 문서를 암호화해 내 Google Drive 에 보관하고, 휴대폰과 PC Chrome 브라우저 어디서나 여세요.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title" data-i18n="footerColProduct">제품</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#features" class="footer-link" data-i18n="navFeatures">기능 소개</a></li>
+            <li><a href="security-architecture.html" class="footer-link" data-i18n="navSecurity">보안</a></li>
+            <li><a href="compare.html" class="footer-link" data-i18n="navCompare">비교</a></li>
+            <li><a href="use-cases.html" class="footer-link" data-i18n="navUseCases">활용 사례</a></li>
+            <li><a href="release-notes.html" class="footer-link" data-i18n="navReleaseNotes">릴리즈 노트</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.hiddendata" class="footer-link" target="_blank" rel="noopener noreferrer" data-i18n="footerPlayStore">Google Play</a></li>
+            <li><a href="index.html#chrome-ext" class="footer-link">Chrome Extension</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title" data-i18n="footerColLegal">법적 고지 & 신뢰</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html" class="footer-link" data-i18n="footerPrivacy">개인정보처리방침</a></li>
+            <li><a href="privacy.html#terms" class="footer-link" data-i18n="footerTerms">이용약관 및 환불 정책</a></li>
+            <li><a href="security-architecture.html" class="footer-link" data-i18n="footerAudit">기술 백서</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title" data-i18n="footerColSupport">고객지원</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:support@hiddendata.app" class="footer-link" data-i18n="footerEmail">개발자 문의 (support@hiddendata.app)</a></li>
+            <li><a href="https://github.com/truehoop81/truehoop81.github.io" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright" data-i18n="footerCopyright">© 2026 HiddenData Team. All rights reserved.</div>
+        <div class="footer-merchant-note" data-i18n="footerMerchant">결제 대행 및 상거래 기록: Polar (Merchant of Record)</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script: I18N Engine initialization -->
+  <script type="module">
+    import { PAGES_I18N } from "../i18n-pages.js";
+    import { initI18n } from "../i18n.js";
+    initI18n(PAGES_I18N);
+  </script>
+</body>
+</html>
