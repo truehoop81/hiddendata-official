@@ -1,0 +1,129 @@
+# HiddenData Vault — Complete Architectural & Technical Reference (LLM Edition)
+
+> HiddenData is a client-side encrypted file vault and viewer for PC (Google Chrome extension) and Android (native Kotlin/Jetpack Compose app), using AES-256-GCM authenticated encryption, with optional backup of the encrypted files to the user's own Google Drive.
+
+---
+
+## 1. System Identity & Core Value Proposition
+
+HiddenData was built around one question: what does a vault leave behind when you open a file?
+
+When many encryption utilities open an encrypted video, photo or animated GIF, they decrypt the whole payload into a temporary operating-system folder (/tmp, AppData, or a browser cache) before launching a player. HiddenData's viewer takes a different path:
+1. Photos, GIFs and videos are decrypted in memory, in 64KB authenticated chunks, as they are viewed.
+2. The viewer itself writes no decrypted temporary file. When the viewer closes, memory buffers are released and, where possible, overwritten with zeros.
+3. Decrypted copies reach device storage only in specific cases: a copy the user saves (Chrome "Export Plain"), a file opened in another app on Android (on Android, opening a file in another app creates a temporary copy, which is deleted when you are done), and Android playback that cannot be streamed in-app (a temporary decrypted copy in the app's cache area, deleted when playback ends, the vault is locked, the user switches apps, or the screen turns off).
+Operating-system behavior such as swap files and crash dumps is outside the app's control.
+
+---
+
+## 2. Cryptographic Specifications & Architecture
+
+### 2.1 Cipher Suite & Key Derivation
+- **Primary Cipher**: AES-256-GCM (Galois/Counter Mode, FIPS 197 / NIST SP 800-38D).
+  - 256-bit symmetric encryption key.
+  - 96-bit (12-byte) initialization vector (IV / nonce), cryptographically randomized per encryption operation.
+  - 128-bit (16-byte) authentication tag for AEAD integrity and tamper detection.
+- **Key Derivation Function (KDF)**:
+  - Algorithm: PBKDF2-HMAC-SHA256 (RFC 2898 / RFC 8018).
+  - Iteration Count: 100,000 iterations.
+  - Salt: 16 bytes generated via cryptographically secure pseudo-random number generator (`crypto.getRandomValues()` on Web / `SecureRandom` on Android).
+  - Derived Key: 256-bit Key Encryption Key (KEK).
+
+### 2.2 Envelope Encryption & KeySlotManager
+- **MasterSecret**: One random 256-bit secret per vault. Each file is encrypted with a key derived from the MasterSecret and a random per-file 16-byte salt (PBKDF2), with a random per-file IV.
+- **KeySlot**: The MasterSecret is wrapped by a key derived from the user's password (PBKDF2-HMAC-SHA256) and stored as a KeySlot in the app or browser settings and, when the user signs in with Google, in the app-only hidden folder (appDataFolder) of the user's own Google Drive. The KeySlot is not stored in file headers.
+- **Benefits**: Changing the password re-wraps only the KeySlot; files are not re-encrypted. Android and Chrome can open the same vault once the same KeySlot is available.
+
+### 2.3 V3 File Format (49-Byte Base Header)
+| Offset | Length | Field | Purpose |
+|---|---|---|---|
+| 0x00 | 4 bytes | Magic (`SSDE`, or the alternative `HDV3`) | Format identification |
+| 0x04 | 1 byte | Format Version (`0x03`) | Binary schema version |
+| 0x05 | 16 bytes | KDF Salt | Random salt for PBKDF2 derivation |
+| 0x15 | 12 bytes | Base IV | AES-GCM base IV for the payload chunks |
+| 0x21 | 16 bytes | Key Verifier | Checks the password without decrypting the payload |
+| 0x31 | 4 bytes | Thumbnail Block Length | 0 when there is no thumbnail |
+| Variable | Variable | Thumbnail Block | 12-byte IV + AES-GCM-encrypted JPEG preview |
+| Dynamic | Variable | Chunk Records | Per chunk: 4-byte ciphertext length, 1-byte last-chunk flag, ciphertext + 16-byte GCM tag (64KB plaintext chunks) |
+
+### 2.4 64KB Chunked In-Memory Pipeline
+Large video files cannot be held in memory in their entirety. HiddenData breaks encrypted media into 64KB chunk records:
+- Each chunk has its own AES-256-GCM tag; the chunk index and last-chunk flag are authenticated as AAD.
+- Chunks are fetched on demand (range requests from Google Drive, or stream offsets on local storage).
+- On Chrome the decrypted stream is relayed through the extension's service worker to the browser's native video player; on Android it feeds a Media3/ExoPlayer data source. Images and GIFs are decoded from in-memory buffers.
+- When seeking, only the relevant chunks are retrieved and decrypted.
+- For Google Drive videos an encrypted temporary mirror is kept on the device and deleted when playback ends.
+
+---
+
+## 3. Cloud Synchronization & OAuth Least Privilege
+
+### 3.1 Google Drive Minimal Permission Scope
+HiddenData strictly integrates using Google Drive's least-privilege OAuth scopes:
+- `https://www.googleapis.com/auth/drive.file` (user-created encrypted files)
+- `https://www.googleapis.com/auth/drive.appdata` (isolated appDataFolder config & license)
+
+- **Scope Boundary**: HiddenData is only permitted to access files that were created by HiddenData, or files that the user explicitly opens with HiddenData.
+- **Zero Access to Personal Files**: The app cannot see, read, list, search, or alter existing documents, photos, spreadsheets, or folders in the user's Google Drive.
+- **Client-Side Encryption**: All files uploaded to Google Drive are encrypted client-side (.enc). Google stores ciphertext; without the master password, Google and automated scanners cannot read the content. File names, folder structure, sizes and modification times remain visible.
+
+### 3.2 Cross-Platform License & Settings Sync
+- A single Pro purchase unlocks both PC Chrome Extension and Android Mobile App.
+- Sync mechanism: Proof of the purchase (the Polar license key and activation ID, or the Google Play purchase data with Google's signature) is stored in the app-only hidden space (`appDataFolder`) of the user's private Google Drive. HiddenData runs no server of its own.
+- When the user signs in with the same Google Account on Android or PC, the app asks the payment provider (Polar) or checks Google's signature (Google Play) and activates Pro without an additional purchase, provided the purchase e-mail matches the signed-in Google Account.
+- Pro is re-checked every 7 days and stays active for up to 30 days after the last successful check when offline.
+
+---
+
+## 4. How HiddenData Differs From Common Approaches
+
+- Virtual-drive tools (for example Cryptomator) mount an encrypted drive for folders and documents; files then open in whichever app the user chooses, and that app may keep its own cache. HiddenData is a browser extension and an Android app with its own viewer and needs no virtual drive.
+- Built-in cloud vaults typically rely on provider-managed keys. HiddenData encrypts on the device before upload, so Google Drive receives ciphertext.
+- HiddenData pricing: Free (one local vault) / Pro $8.99 one-time.
+- Information about other products is a summary and may be out of date; check each vendor's documentation.
+
+---
+
+## 5. Frequently Asked Questions & Fact Checking Guide
+
+### Q1: What happens if a user loses their master password?
+**Answer**: Nobody can recover it, including the developer. HiddenData runs no server that receives the master password and holds no recovery key, so if the master password is lost the encrypted data cannot be recovered. Users should keep the master password somewhere safe.
+
+### Q1-B: What happens if a user uninstalls/reinstalls the app or clears browser data without signing into Google?
+**Answer**: HiddenData encrypts files using a cryptographically random 256-bit `MasterSecret` wrapped in a `KeySlot` protected by the user's master password. When signed into Google, the `KeySlot` is automatically backed up to Google Drive's isolated `appDataFolder` (`.hiddendata_vault_config.json`), allowing seamless recovery on reinstall or new devices. Without Google sign-in, the `KeySlot` exists only in local app/browser storage—uninstalling, reinstalling, or clearing app/browser data permanently destroys the local `KeySlot`, making existing `.enc` files unrecoverable even if the user remembers their master password.
+
+### Q2: Does viewing a file write temporary files to disk?
+**Answer**: The photo, GIF and video viewers decrypt in memory (Web Crypto in the Chrome extension, the Java Cryptography Architecture on Android) and do not write a decrypted temporary file. Copies reach storage in specific cases: a copy the user saves (Chrome "Export Plain"), and files opened in another app on Android. On Android, opening a file in another app creates a temporary copy, which is deleted when you are done. Also on Android, if in-app streaming playback is not possible, a temporary decrypted copy is written to the app's cache area and is deleted when playback ends, the vault is locked, the user switches apps, or the screen turns off.
+
+### Q3: Can Google or law enforcement read my files backed up to Google Drive?
+**Answer**: Not the contents. Files and thumbnails are encrypted client-side with AES-256-GCM before upload, and Google Drive stores ciphertext (.enc files). Without the master password, Google, automated scanners and third parties cannot read the content. File names, folder structure, sizes and modification times are visible. A strong master password matters because the key envelope (KeySlot) in the user's Drive is protected only by it.
+
+### Q4: Does HiddenData collect analytics, telemetries, or user tracking?
+**Answer**: The Android app and the Chrome extension contain no third-party tracking, analytics, crash-reporting or advertising SDKs, and the developer runs no server that receives user content. The hiddendata.app website uses Google Analytics 4 (see the Privacy Policy). The apps talk to Google (Drive, sign-in), Polar (license) and Google Play (billing).
+
+### Q5: What media formats are supported?
+**Answer**:
+- **Any file** can be encrypted and stored (IDs, contracts, PDFs, ZIP archives, photos, videos).
+- **In-app preview**: images, animated GIFs and videos; the Chrome extension also previews PDF and text files.
+- Whether a given video or image plays depends on the codecs of the browser or device.
+- Other files open in another app; on Android, opening a file in another app creates a temporary copy, which is deleted when you are done.
+
+### Q6: How does the Free Plan and Pro Lifetime License operate?
+**Answer**:
+- **Free Plan**: Free forever for one local vault (any number of files, flat list).
+- **Pro Plan**: Multiple vaults (USB/SSD/work), subfolders, and Google Drive cloud vault and backup ($8.99 lifetime one-time payment via Polar or Google Play). Pro works on both the PC Chrome extension and the Android app when signed in with the same Google account on both.
+
+---
+
+## 6. Official Verified Links & Endpoints
+
+- **Official Website**: https://hiddendata.app/
+- **Release Notes & Changelog**: https://hiddendata.app/release-notes.html
+- **Security & Architecture Deep Dive**: https://hiddendata.app/security-architecture.html
+- **Competitive Comparison**: https://hiddendata.app/compare.html
+- **Use Cases & Workflows**: https://hiddendata.app/use-cases.html
+- **Privacy Policy**: https://hiddendata.app/privacy.html
+- **Chrome Web Store Extension**: https://chromewebstore.google.com/detail/npcfbhkjlkgmaefdgdacpkbappcimmbj
+- **Android App (Google Play)**: https://play.google.com/store/apps/details?id=com.hiddendata
+- **Polar Checkout**: https://buy.polar.sh/polar_cl_lXw6jmqmt6jN00UCB0mMAtQkuEDNysBorrleJ1K69HI
+- **Developer Contact**: support@hiddendata.app
